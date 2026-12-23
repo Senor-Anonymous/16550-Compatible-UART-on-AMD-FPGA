@@ -1,0 +1,1 @@
+In creating the following project, I have used ChatGPT mainly to guide me along the path and to resolve technical doubts regarding the working and specifications of PC16550D. In addition it has been used to debug my code in cases where I couldn't find errors by myself, or some timing issues (like suing blocking instead of non-blocking assignments)
