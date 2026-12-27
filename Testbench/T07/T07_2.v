@@ -52,7 +52,7 @@ module T07_2;
     end end
     initial begin
     $monitor("clk=%b,reset=%b,tim=%b,rx=%b,count=%h,out_data=%h,PE=%b,FE=%b,done=%b",clk,reset,tim,rx,counter,out_data,PE,FE,done);
-    clk=0;reset=1'b1;tim=0;counter=0;rx=1'b1;parity_bit=2'b01;
+    clk=0;reset=1'b1;tim=0;counter=0;rx=1'b1;parity_bit=2'b11;
     #15 reset=0;
      rx=1'b0;
     #8640 rx=1'b1; 
@@ -61,8 +61,8 @@ module T07_2;
     #17280 rx=0;
     #8640 rx=1'b1;
     #17280 rx=0;
-    #8640 rx=1'b1;
-    #17280;
+    #17280 rx=1'b1;
+    #8640;
     $display("End of file");
     if ((out_data==8'h6D)&&(done)&&(~PE)&&(~FE))
     $display ("All tests passed.");
