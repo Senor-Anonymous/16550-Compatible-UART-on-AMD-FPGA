@@ -63,14 +63,16 @@ module Test;
     #8640 rx=1'b1;
     #8640 
     $display("End of file");
-    if ((out_data==8'h45)&&(done)&&(~PE)&&(~FE))
-    $display ("All tests passed.");
-     else $display("Tests failed. See below to check for specific errors");
-    if (out_data!=8'h45) $display("Incorrect data bit sent");
-    if (~done) $display("Line Status- Data Ready not set");
-    if (PE) $display("Wrong parity sent");
-    if (FE) $display("Framing error. Expecting 1 at stop bit");
+        if ((out_data==8'h45)&&(done)&&(~PE)&&(~FE))         //No Error Condition
+            $display ("All tests passed.");                            //No Error Message
+     else begin
+         $display("Tests failed. See below to check for specific errors");
+        if (out_data!=8'h45) $display("Incorrect data bit sent");            //Checking for corrupted data during recieving
+        if (~done) $display("Line Status- Data Ready not set");              //Checking if Line Status bit(LSR[0])-Data Recieved has been set
+         if (PE) $display("Wrong parity sent");                              //Checking for incorrect parity in the recieved signal, triggering LSR[2]
+         if (FE) $display("Framing error. Expecting 1 at stop bit");         //Checking for framing error, triggering LSR[3]
      $finish;
+    end
     end
 endmodule
       
