@@ -5,7 +5,7 @@
 // 
 // Create Date: 21.12.2026 12:31:02
 // Design Name: 
-// Module Name: Test
+// Module Name: T05
 // Project Name: 
 // Target Devices: 
 // Tool Versions: 
@@ -20,7 +20,7 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 
-module Test;
+module T05;
     reg clk,start_bit,tim,reset;
     reg [7:0] write_data;
     reg [1:0] parity;
