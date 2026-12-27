@@ -193,3 +193,9 @@ The goal is software-level compatibility with the 16550 register interface for t
 ---
 
 This README describes the intended project scope and current development stage. Feature checkboxes and test claims should be updated only after the corresponding work has been completed and verified.
+
+## AI Use Statement
+ChatGPT was used during the development of this project primarily as a supplementary learning resource. I used it to clarify technical doubts regarding the PC16550D UART, understand certain aspects of its specifications and operation, and occasionally seek assistance in debugging my Verilog implementation. This included identifying errors that were difficult to trace independently and resolving timing-related issues, such as the incorrect use of blocking and non-blocking assignments.
+
+The design and implementation of the project, including the development of the RTL modules and their testing, were carried out by me. ChatGPT was used only to support my understanding and troubleshooting process, and not as a source of pre-written project code.
+
