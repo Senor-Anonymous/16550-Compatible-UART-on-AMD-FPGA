@@ -65,7 +65,7 @@ module Test;
     #96000 
     $display("Reached Final Check");
     if (rec_dat=={1'b1,write_data,1'b0})begin 
-    $display("No errors detected.Test passed");
+        $display("No errors detected.Test passed");  //No Error Message
     end
     else begin 
     $display("There are some errors");
