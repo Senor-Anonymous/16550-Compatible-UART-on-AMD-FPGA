@@ -5,7 +5,7 @@
 // 
 // Create Date: 23.12.2026 14:22:28
 // Design Name: 
-// Module Name: Test
+// Module Name: T06
 // Project Name: 
 // Target Devices: 
 // Tool Versions: 
@@ -20,7 +20,7 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 
-module Test;
+module T06;
     reg rx,clk,reset,tim;
     reg [1:0] parity_bit;
     wire [7:0] out_data;
