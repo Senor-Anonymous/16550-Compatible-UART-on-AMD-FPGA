@@ -147,7 +147,6 @@ The hardware validation plan includes sending and receiving 10,000 random bytes 
 - **Hardware debug:** Integrated Logic Analyzer (ILA)
 - **Host-side testing:** Python and pySerial
 
-The exact FPGA board and device should be recorded here once selected.
 
 ## Repository layout
 
@@ -155,16 +154,15 @@ A possible repository organisation is:
 
 ```text
 .
-├── rtl/             # Verilog design modules
-├── sim/             # Testbench and simulation files
+├── RTL/             # Verilog design modules
+├── Testbench/       # Testbench and simulation files
 ├── constraints/     # FPGA pin and timing constraints (XDC)
-├── scripts/         # Build and rebuild scripts
+├── script/          # Build and rebuild scripts
 ├── host/            # Python serial test utilities
-├── docs/            # Register specification, timing diagrams, report
+├── spec/            # Register specification, timing diagrams, report
+├── LICENSE          # Copyright claims and governance of third-party use
 └── README.md
 ```
-
-Update this tree to match the files actually present in the repository.
 
 ## Compatibility
 
