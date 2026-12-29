@@ -103,7 +103,7 @@ For a 100 MHz input clock, the planned divisor settings are:
 | 230400 | 27 | 231481 | +0.47% |
 | 921600* | 7 | 892857 | -3.12% |
 
-\*921600 baud is an extrapolation/stretch target. The required hardware baud rates are 115200 and 230400.
+\* 921600 baud is an extrapolation/stretch target. The required hardware baud rates are 115200 and 230400.
 
 ## Design approach
 
