@@ -182,9 +182,9 @@ The goal is software-level compatibility with the 16550 register interface for t
 - [x] Baud-rate divisor calculations
 - [x] Internal bus signal definition
 - [x] Read and write bus timing diagrams
-- [ ] Complete register bit-field specification
-- [ ] RTL implementation
-- [ ] Self-checking simulation testbench
+- [x] Complete register bit-field specification
+- [x] RTL implementation
+- [x] Self-checking simulation testbench
 - [ ] FPGA synthesis and implementation
 - [ ] Timing-constraint and timing-closure checks
 - [ ] On-board UART echo test
