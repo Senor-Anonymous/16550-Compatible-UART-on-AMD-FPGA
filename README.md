@@ -91,9 +91,9 @@ The read-data and write-data paths are separate. This is an FPGA-internal interf
 
 The UART uses the conventional 16-times baud-rate divisor:
 
-\[
+$$
 D = \frac{f_{\mathrm{clk}}}{16 \times \mathrm{baud\ rate}}
-\]
+$$
 
 For a 100 MHz input clock, the planned divisor settings are:
 
