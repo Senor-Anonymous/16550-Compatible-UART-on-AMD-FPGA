@@ -199,3 +199,8 @@ ChatGPT was used during the development of this project primarily as a supplemen
 
 The design and implementation of the project, including the development of the RTL modules and their testing, were carried out by me. ChatGPT was used only to support my understanding and troubleshooting process, and not as a source of pre-written project code.
 
+## LICENSE
+
+Copyright (C) 2026 Md Imbisat Azim
+
+This project is licensed under the GNU General Public License v3.0 (GPLv3). See the [LICENSE](LICENSE) file for details.
